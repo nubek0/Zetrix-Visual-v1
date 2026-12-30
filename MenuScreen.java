@@ -47,7 +47,7 @@ public class MenuScreen extends Screen {
         Map.entry("gapples", "Обычные и зачарованные"),
         Map.entry("pearls", "Сколько осталось"),
         Map.entry("crystals", "Кристаллы и обсидиан"),
-        Map.entry("potions", "Сколько осталось"),
+        Map.entry("splash", "Сколько осталось"),
         Map.entry("xpbottles", "Для починки"),
         Map.entry("shieldcd", "Сбит или готов"),
         Map.entry("targethp", "Здоровье противника"),
@@ -186,7 +186,7 @@ public class MenuScreen extends Screen {
                     "chunk", "online", "lookblock", "xplevel", "hpnum", "armorpts", "axis", "gametime", "moon", "hostiles"),
             List.of("wfire", "wsnow", "wwax", "wcopper", "wwhite", "wmycel", "wbubble", "wsmoke", "wportal", "wdragon", "jump", "circle", "arrows", "range", "durawarn", "death", "chunks", "norain", "nohurt", "smooth", "fov", "wallpaper"),
             List.of("marker", "hitwave", "spiral", "bubbles", "fighttime", "hitsound",
-                    "totemwarn", "gapples", "pearls", "crystals", "potions", "xpbottles", "shieldcd", "targethp", "targetdist", "targetarmor", "targetitem", "weakarmor", "charge", "bowcharge", "healhint", "effectend", "combohud", "hits", "deaths", "combatwarn", "auction", "killfx", "combo", "hit", "circle", "range", "durawarn", "hitmarker", "damage", "autorun", "bowzoom", "ghosts", "respawn"),
+                    "totemwarn", "gapples", "pearls", "crystals", "splash", "xpbottles", "shieldcd", "targethp", "targetdist", "targetarmor", "targetitem", "weakarmor", "charge", "bowcharge", "healhint", "effectend", "combohud", "hits", "deaths", "combatwarn", "auction", "killfx", "combo", "hit", "circle", "range", "durawarn", "hitmarker", "damage", "autorun", "bowzoom", "ghosts", "respawn"),
             List.of("worldfx", "stardust", "fireworks", "paleleaves", "blossom", "crimson", "warped", "glowsky", "sparks", "ashfall", "soulsky", "stars", "milkyway", "meteors", "petals", "snowfall", "timeset", "fireflies", "haze", "snowsteps", "freelook", "norain", "marks"),
             List.of("food_count", "torches", "diamonds", "iron", "goldore", "emeralds", "rockets", "wings", "water", "sleep",
                     "binds", "refill", "lowhp", "hungerwarn", "invfull", "respawn", "durawarn", "death", "notice", "elytra", "fall", "breaktime", "afk"));
@@ -274,7 +274,7 @@ public class MenuScreen extends Screen {
         round(c, x - 1, y - 1, W + 2, H + 2, a & 0x66FFFFFF);
         round(c, x, y, W, H, 0xD80E0E15);
         round(c, x + 4, y + 4, SIDE - 6, H - 8, 0xC0181822);
-        c.drawCenteredTextWithShadow(textRenderer, "ZETRIX v15", x + SIDE / 2 + 1, y + 14, a);
+        c.drawCenteredTextWithShadow(textRenderer, "ZETRIX v16", x + SIDE / 2 + 1, y + 14, a);
         for (int i = 0; i < TABS.length; i++) {
             int ty = y + 34 + i * 19;
             if (i == tab && search.isEmpty()) round(c, x + 9, ty, SIDE - 16, 17, a);

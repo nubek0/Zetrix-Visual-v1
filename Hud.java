@@ -33,7 +33,7 @@ public class Hud {
             "island", "coords", "cooldowns", "keybinds", "friendshud", "gps",
             "arrowcount", "ram", "helditem", "slots", "fighttime", "light", "days", "date",
             "chunk", "online", "lookblock", "xplevel", "hpnum", "armorpts", "axis", "gametime", "moon", "hostiles",
-            "totemwarn", "gapples", "pearls", "crystals", "potions", "xpbottles", "shieldcd", "targethp", "targetdist", "targetarmor", "targetitem", "weakarmor", "charge", "bowcharge", "healhint", "effectend", "combohud", "hits", "deaths", "combatwarn", "auction",
+            "totemwarn", "gapples", "pearls", "crystals", "splash", "xpbottles", "shieldcd", "targethp", "targetdist", "targetarmor", "targetitem", "weakarmor", "charge", "bowcharge", "healhint", "effectend", "combohud", "hits", "deaths", "combatwarn", "auction",
             "food_count", "torches", "diamonds", "iron", "goldore", "emeralds", "rockets", "wings", "water", "sleep"};
     private static final int[][] SIZE = {{90, 16}, {120, 43}, {64, 86}, {72, 18}, {120, 56},
             {100, 50}, {164, 56}, {70, 46}, {70, 13}, {100, 13}, {60, 13}, {130, 13}, {90, 13}, {120, 13}, {90, 80}, {96, 54}, {80, 13}, {90, 13}, {100, 13}, {130, 108}, {96, 96},

@@ -199,7 +199,7 @@ public class Add {
             case "gapples" -> lines.add("Яблоки: " + inv.count(Items.GOLDEN_APPLE) + " / §d" + inv.count(Items.ENCHANTED_GOLDEN_APPLE));
             case "pearls" -> lines.add("Жемчуг: " + inv.count(Items.ENDER_PEARL));
             case "crystals" -> lines.add("Кристаллы: " + inv.count(Items.END_CRYSTAL) + "  Обсидиан: " + inv.count(Items.OBSIDIAN));
-            case "potions" -> lines.add("Взрывные зелья: " + inv.count(Items.SPLASH_POTION));
+            case "splash" -> lines.add("Взрывные зелья: " + inv.count(Items.SPLASH_POTION));
             case "xpbottles" -> lines.add("Опыт: " + inv.count(Items.EXPERIENCE_BOTTLE));
             case "shieldcd" -> lines.add(p.getItemCooldownManager().isCoolingDown(new ItemStack(Items.SHIELD))
                     ? "§cЩит сбит" : "§aЩит готов");
