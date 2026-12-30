@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "zetrix_visual",
+  "version": "1.0.0",
+  "name": "Zetrix Visual",
+  "environment": "client",
+  "mixins": ["zetrix_visual.mixins.json"],
+  "entrypoints": { "client": ["zetrix.visual.ZetrixVisual"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "fabric-api": "*", "java": ">=21" }
+}

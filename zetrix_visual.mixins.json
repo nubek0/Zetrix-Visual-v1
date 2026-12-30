@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "zetrix.visual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["WallpaperMixin", "HandMixin", "FireMixin", "LookMixin", "CameraMixin", "ScrollMixin", "TimeMixin", "SessionMixin", "NameMixin", "TabMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
